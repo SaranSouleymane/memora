@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide d'utilisation — Memora</title>
+<meta name="description" content="Le guide Memora en vidéo : cours, lecteur, flashcards, planning d'examen, progression et calendrier, geste par geste.">
+<meta name="theme-color" content="#6D5EF3">
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><img src="logo.jpg" alt="Logo Memora" class="logo-img">Memora</a>
+    <nav class="nav-links">
+      <a href="index.html#fonctionnalites">Fonctionnalités</a>
+      <a href="guide.html">Guide</a>
+      <a href="index.html#video">Vidéo</a>
+      <a href="index.html#installer">Installer</a>
+      <a class="nav-cta" href="https://github.com/SaranSouleymane/memora/releases/latest/download/Memora.apk">Télécharger</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="guide-hero">
+    <a href="index.html">← Retour à l'accueil</a>
+    <h1 style="margin-top:10px">Le guide <span class="grad">Memora</span></h1>
+    <p class="tagline">Six démonstrations filmées dans l'application, découpées en
+      chapitres. Touche un chapitre pour aller directement au geste expliqué.</p>
+    <nav class="toc" aria-label="Sommaire du guide">
+      <a href="#cours">Mes cours</a>
+      <a href="#lecteur">Le lecteur</a>
+      <a href="#flashcards">Flashcards</a>
+      <a href="#planning">Planning d'examen</a>
+      <a href="#progression">Progression</a>
+      <a href="#calendrier">Calendrier</a>
+    </nav>
+  </section>
+
+  <!-- ================= MES COURS ================= -->
+  <section id="cours" class="guide-section">
+    <div class="guide-head">
+      <div class="ico">📚</div>
+      <div>
+        <h2>Mes cours</h2>
+        <p>Ranger un dossier, importer ses fichiers et les retrouver.</p>
+      </div>
+    </div>
+
+    <div class="guide-player">
+      <div class="player-frame">
+        <video id="video-cours" class="guide-video" playsinline preload="metadata"
+               poster="img/guide-cours.jpg" width="480" height="980"
+               aria-label="Démonstration de Mes cours">
+          <source src="video/guide/cours.mp4" type="video/mp4">
+          <a href="video/guide/cours.mp4">Télécharger la vidéo</a>
+        </video>
+        <div class="player-bar">
+          <button class="pbtn" type="button" data-play="cours" aria-label="Lancer la démonstration Mes cours">▶</button>
+          <input class="pseek" type="range" min="0" max="1000" value="0" step="1" data-seek="cours" aria-label="Position dans la démonstration Mes cours">
+          <span class="ptime" data-time="cours">0:00 / 0:00</span>
+        </div>
+      </div>
+
+      <div class="steps">
+        <p class="player-hint">Regarde la démo, ou touche l'heure d'un chapitre pour y aller.</p>
+
+        <div class="step" data-time="0">
+          <div class="step-num">1</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Crée un dossier <button class="clip" type="button" data-video="cours" data-time="0">0:00</button></h3>
+              <p>Touche le bouton + en bas à droite, puis « Dossier ».
+                Donne-lui le nom de ta matière : ici, Physiologie. Touche Créer.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="4.2">
+          <div class="step-num">2</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Ouvre le dossier <button class="clip" type="button" data-video="cours" data-time="4.2">0:04</button></h3>
+              <p>Le dossier apparaît dans Mes cours. Ouvre-le, puis touche +
+                et choisis « PDF, PowerPoint et Word ».</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="7.2">
+          <div class="step-num">3</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Sélectionne tes fichiers <button class="clip" type="button" data-video="cours" data-time="7.2">0:07</button></h3>
+              <p>Le sélecteur Android s'ouvre sur tes fichiers. Coche-les un par
+                un : le compteur en haut suit la sélection. Touche l'icône
+                d'import en haut à droite.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="13.8">
+          <div class="step-num">4</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Retrouve-les dans Mes cours <button class="clip" type="button" data-video="cours" data-time="13.8">0:14</button></h3>
+              <p>Memora importe les fichiers et les range dans le dossier. Ils
+                apparaissent avec leur type (PDF, PPTX…) et leur temps de lecture.</p>
+              <p class="step-note">Le menu ⋮ d'un cours permet de le renommer ou
+                de le déplacer ; le tri du haut change l'ordre de la liste.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LECTEUR ================= -->
+  <section id="lecteur" class="guide-section">
+    <div class="guide-head">
+      <div class="ico">🖍️</div>
+      <div>
+        <h2>Le lecteur</h2>
+        <p>Lire, zoomer, annoter et retrouver sa page.</p>
+      </div>
+    </div>
+
+    <div class="guide-player">
+      <div class="player-frame">
+        <video id="video-lecteur" class="guide-video" playsinline preload="metadata"
+               poster="img/guide-lecteur.jpg" width="480" height="980"
+               aria-label="Démonstration du lecteur">
+          <source src="video/guide/lecteur.mp4" type="video/mp4">
+          <a href="video/guide/lecteur.mp4">Télécharger la vidéo</a>
+        </video>
+        <div class="player-bar">
+          <button class="pbtn" type="button" data-play="lecteur" aria-label="Lancer la démonstration Le lecteur">▶</button>
+          <input class="pseek" type="range" min="0" max="1000" value="0" step="1" data-seek="lecteur" aria-label="Position dans la démonstration Le lecteur">
+          <span class="ptime" data-time="lecteur">0:00 / 0:00</span>
+        </div>
+      </div>
+
+      <div class="steps">
+        <p class="player-hint">Regarde la démo, ou touche l'heure d'un chapitre pour y aller.</p>
+
+        <div class="step" data-time="0">
+          <div class="step-num">1</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Ouvre un cours <button class="clip" type="button" data-video="lecteur" data-time="0">0:00</button></h3>
+              <p>Touche une carte de cours : le lecteur s'ouvre sur ta dernière
+                page et ton temps de lecture est compté automatiquement.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="2">
+          <div class="step-num">2</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Zoome et choisis l'affichage <button class="clip" type="button" data-video="lecteur" data-time="2">0:02</button></h3>
+              <p>La loupe propose plusieurs niveaux, de 75 % à 200 % et plus.
+                L'icône d'affichage passe d'une page à deux pages, et Memora
+                retient ton choix.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="11.3">
+          <div class="step-num">3</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Surligne un passage <button class="clip" type="button" data-video="lecteur" data-time="11.3">0:11</button></h3>
+              <p>Appui long sur un mot, puis ajuste la sélection. Dans la barre
+                d'outils, touche le surligneur, le soulignement ou la barre.
+                « Modifications enregistrées » confirme la sauvegarde.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="20.3">
+          <div class="step-num">4</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Retrouve ta page <button class="clip" type="button" data-video="lecteur" data-time="20.3">0:20</button></h3>
+              <p>Le signet marque ta page (« Page 11 marquée »). La barre du bas
+                règle la page et le zoom ; « Aller à » permet de saisir un numéro
+                ou de choisir un signet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FLASHCARDS ================= -->
+  <section id="flashcards" class="guide-section">
+    <div class="guide-head">
+      <div class="ico">🃏</div>
+      <div>
+        <h2>Les flashcards</h2>
+        <p>Créer un paquet, réviser et terminer sa session.</p>
+      </div>
+    </div>
+
+    <div class="guide-player">
+      <div class="player-frame">
+        <video id="video-flashcards" class="guide-video" playsinline preload="metadata"
+               poster="img/guide-flashcards.jpg" width="480" height="980"
+               aria-label="Démonstration des flashcards">
+          <source src="video/guide/flashcards.mp4" type="video/mp4">
+          <a href="video/guide/flashcards.mp4">Télécharger la vidéo</a>
+        </video>
+        <div class="player-bar">
+          <button class="pbtn" type="button" data-play="flashcards" aria-label="Lancer la démonstration Les flashcards">▶</button>
+          <input class="pseek" type="range" min="0" max="1000" value="0" step="1" data-seek="flashcards" aria-label="Position dans la démonstration Les flashcards">
+          <span class="ptime" data-time="flashcards">0:00 / 0:00</span>
+        </div>
+      </div>
+
+      <div class="steps">
+        <p class="player-hint">Regarde la démo, ou touche l'heure d'un chapitre pour y aller.</p>
+
+        <div class="step" data-time="0">
+          <div class="step-num">1</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Crée un paquet <button class="clip" type="button" data-video="flashcards" data-time="0">0:00</button></h3>
+              <p>Depuis Mes cours, touche + puis « Flashcards ». Nomme le paquet
+                (ici « Cartes Physio ») et touche Créer. Tu peux ensuite ajouter
+                des cartes avec « Ajouter des cartes ».</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="7.5">
+          <div class="step-num">2</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Lance la révision <button class="clip" type="button" data-video="flashcards" data-time="7.5">0:07</button></h3>
+              <p>Ouvre un paquet qui contient déjà des cartes et touche « Étudier
+                les cartes ». Memora te donne les cartes du jour, pas toute la
+                liste.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="11.3">
+          <div class="step-num">3</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Affiche la réponse et note <button class="clip" type="button" data-video="flashcards" data-time="11.3">0:11</button></h3>
+              <p>Lis la question, touche « Afficher Réponse », puis note la carte :
+                Encore, Difficile, Bien ou Facile. La carte suivante arrive
+                aussitôt.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="20.5">
+          <div class="step-num">4</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Termine la session <button class="clip" type="button" data-video="flashcards" data-time="20.5">0:20</button></h3>
+              <p>Quand toutes les cartes sont passées, Memora affiche « Bravo ! »
+                et ton score. Touche Continuer : le paquet indique les cartes
+                maîtrisées.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PLANNING ================= -->
+  <section id="planning" class="guide-section">
+    <div class="guide-head">
+      <div class="ico">🗓️</div>
+      <div>
+        <h2>Le planning d'examen</h2>
+        <p>Donne tes cours et tes dates. Memora répartit les révisions.</p>
+      </div>
+    </div>
+
+    <div class="guide-player">
+      <div class="player-frame">
+        <video id="video-planning" class="guide-video" playsinline preload="metadata"
+               poster="img/guide-planning.jpg" width="480" height="980"
+               aria-label="Démonstration du planning d'examen">
+          <source src="video/guide/planning.mp4" type="video/mp4">
+          <a href="video/guide/planning.mp4">Télécharger la vidéo</a>
+        </video>
+        <div class="player-bar">
+          <button class="pbtn" type="button" data-play="planning" aria-label="Lancer la démonstration Le planning d'examen">▶</button>
+          <input class="pseek" type="range" min="0" max="1000" value="0" step="1" data-seek="planning" aria-label="Position dans la démonstration Le planning d'examen">
+          <span class="ptime" data-time="planning">0:00 / 0:00</span>
+        </div>
+      </div>
+
+      <div class="steps">
+        <p class="player-hint">Regarde la démo, ou touche l'heure d'un chapitre pour y aller.</p>
+
+        <div class="step" data-time="0">
+          <div class="step-num">1</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Ouvre le formulaire <button class="clip" type="button" data-video="planning" data-time="0">0:00</button></h3>
+              <p>Onglet Planning, puis « Ajouter un planning de révision ».
+                Le formulaire s'ouvre à l'étape 1 — Informations.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="3.4">
+          <div class="step-num">2</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Nom et dates <button class="clip" type="button" data-video="planning" data-time="3.4">0:03</button></h3>
+              <p>Donne un nom au planning, puis choisis la date de début et la
+                date de fin dans le calendrier.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="10">
+          <div class="step-num">3</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Jours de révision <button class="clip" type="button" data-video="planning" data-time="10">0:10</button></h3>
+              <p>Les jours de la période sont cochés d'office. Touche un jour
+                pour le retirer ou l'ajouter : les pastilles montrent ce qui est
+                déjà prévu. Puis touche Suivant.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="12.4">
+          <div class="step-num">4</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Choisis les cours <button class="clip" type="button" data-video="planning" data-time="12.4">0:12</button></h3>
+              <p>Étape 2 : touche « Sélectionner les cours », coche les cours à
+                réviser, puis ferme la feuille.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="16.4">
+          <div class="step-num">5</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Règle le temps par cours <button class="clip" type="button" data-video="planning" data-time="16.4">0:16</button></h3>
+              <p>Ajuste les minutes de chaque cours avec les pastilles (10 à 45)
+                ou le curseur. Le récapitulatif du bas se met à jour : sessions,
+                total, temps par jour.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="22.1">
+          <div class="step-num">6</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Heures et rappel <button class="clip" type="button" data-video="planning" data-time="22.1">0:22</button></h3>
+              <p>Étape 3 : choisis l'heure de session, ajoute une séance si
+                besoin, active le rappel, puis touche Valider.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="25.4">
+          <div class="step-num">7</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Vérifie l'aperçu <button class="clip" type="button" data-video="planning" data-time="25.4">0:25</button></h3>
+              <p>L'aperçu montre les sessions, jour par jour. Touche une date
+                pour voir le détail. Si tout te convient, touche Valider une
+                dernière fois.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="34.5">
+          <div class="step-num">8</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Valide et gère <button class="clip" type="button" data-video="planning" data-time="34.5">0:34</button></h3>
+              <p>Le planning apparaît dans la liste avec ses dates. Son menu ⋮
+                permet de le renommer, de le modifier, de le masquer ou de le
+                supprimer.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="39.2">
+          <div class="step-num">9</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Analyse du planning <button class="clip" type="button" data-video="planning" data-time="39.2">0:39</button></h3>
+              <p>Touche le planning pour ouvrir l'analyse : durée totale, temps
+                par jour, temps de lecture par cours et calendrier des sessions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROGRESSION ================= -->
+  <section id="progression" class="guide-section">
+    <div class="guide-head">
+      <div class="ico">📈</div>
+      <div>
+        <h2>La progression</h2>
+        <p>Voir ton effort en un coup d'œil.</p>
+      </div>
+    </div>
+
+    <div class="guide-player">
+      <div class="player-frame">
+        <video id="video-progression" class="guide-video" playsinline preload="metadata"
+               poster="img/guide-progression.jpg" width="480" height="980"
+               aria-label="Démonstration de la progression">
+          <source src="video/guide/progression.mp4" type="video/mp4">
+          <a href="video/guide/progression.mp4">Télécharger la vidéo</a>
+        </video>
+        <div class="player-bar">
+          <button class="pbtn" type="button" data-play="progression" aria-label="Lancer la démonstration La progression">▶</button>
+          <input class="pseek" type="range" min="0" max="1000" value="0" step="1" data-seek="progression" aria-label="Position dans la démonstration La progression">
+          <span class="ptime" data-time="progression">0:00 / 0:00</span>
+        </div>
+      </div>
+
+      <div class="steps">
+        <p class="player-hint">Regarde la démo, ou touche l'heure d'un chapitre pour y aller.</p>
+
+        <div class="step" data-time="0">
+          <div class="step-num">1</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Ta progression <button class="clip" type="button" data-video="progression" data-time="0">0:00</button></h3>
+              <p>L'onglet Progression rassemble ta série de jours, ton temps de
+                lecture, tes cartes à étudier, en cours et maîtrisées, et ton
+                activité de la semaine.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="4">
+          <div class="step-num">2</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Le détail d'un planning <button class="clip" type="button" data-video="progression" data-time="4">0:04</button></h3>
+              <p>Touche un planning pour voir chaque session, le temps lu et le
+                bouton Étudier qui ouvre directement la révision.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALENDRIER ================= -->
+  <section id="calendrier" class="guide-section">
+    <div class="guide-head">
+      <div class="ico">📅</div>
+      <div>
+        <h2>Le calendrier</h2>
+        <p>Tout ce qui est prévu, jour par jour.</p>
+      </div>
+    </div>
+
+    <div class="guide-player">
+      <div class="player-frame">
+        <video id="video-calendrier" class="guide-video" playsinline preload="metadata"
+               poster="img/guide-calendrier.jpg" width="480" height="980"
+               aria-label="Démonstration du calendrier">
+          <source src="video/guide/calendrier.mp4" type="video/mp4">
+          <a href="video/guide/calendrier.mp4">Télécharger la vidéo</a>
+        </video>
+        <div class="player-bar">
+          <button class="pbtn" type="button" data-play="calendrier" aria-label="Lancer la démonstration Le calendrier">▶</button>
+          <input class="pseek" type="range" min="0" max="1000" value="0" step="1" data-seek="calendrier" aria-label="Position dans la démonstration Le calendrier">
+          <span class="ptime" data-time="calendrier">0:00 / 0:00</span>
+        </div>
+      </div>
+
+      <div class="steps">
+        <p class="player-hint">Regarde la démo, ou touche l'heure d'un chapitre pour y aller.</p>
+
+        <div class="step" data-time="0">
+          <div class="step-num">1</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Tout ton mois <button class="clip" type="button" data-video="calendrier" data-time="0">0:00</button></h3>
+              <p>Le calendrier rassemble les cours, les flashcards et les
+                plannings. La légende en haut et les pastilles indiquent ce qui
+                est prévu chaque jour.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="5.7">
+          <div class="step-num">2</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Une journée <button class="clip" type="button" data-video="calendrier" data-time="5.7">0:05</button></h3>
+              <p>Touche une date : la feuille du bas liste les cours, les
+                sessions et les cartes prévues. Touche une ligne pour ouvrir le
+                détail.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="14.2">
+          <div class="step-num">3</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Reprogrammer ou annuler <button class="clip" type="button" data-video="calendrier" data-time="14.2">0:14</button></h3>
+              <p>Le menu ⋮ d'une tâche propose « Reprogrammer » ou « Annuler
+                cette tâche ». Choisis l'heure avec les molettes, puis Valider.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step" data-time="17.7">
+          <div class="step-num">4</div>
+          <div class="step-main">
+            <div class="step-text">
+              <h3>Ajouter une planification <button class="clip" type="button" data-video="calendrier" data-time="17.7">0:17</button></h3>
+              <p>Dans la feuille d'un jour, touche + à côté d'un cours, règle
+                l'heure, puis Valider : le créneau rejoint le calendrier.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fin-guide">
+    <h2>Prêt à réviser mieux ?</h2>
+    <p>Memora est gratuit, sans compte et fonctionne hors-ligne.</p>
+    <a class="btn btn-primary"
+       href="https://github.com/SaranSouleymane/memora/releases/latest/download/Memora.apk">
+       ⬇ Télécharger l'APK</a>
+  </section>
+</main>
+
+<footer>
+  © 2026 l'Équipe · Memora v0.1.5 · Site hébergé par GitHub Pages
+  <div class="pied-liens">
+    <a href="index.html">Accueil</a>
+    <a href="guide.html">Guide</a>
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="conditions.html">Conditions</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var videos = {};
+
+  document.querySelectorAll("video.guide-video").forEach(function (video) {
+    videos[video.id.replace(/^video-/, "")] = video;
+
+    // Une seule vidéo à la fois.
+    video.addEventListener("play", function () {
+      Object.keys(videos).forEach(function (key) {
+        var other = videos[key];
+        if (other !== video && !other.paused) other.pause();
+      });
+    });
+  });
+
+  document.querySelectorAll(".guide-player").forEach(function (zone) {
+    var video = zone.querySelector("video.guide-video");
+    if (!video) return;
+
+    var steps = Array.prototype.slice
+      .call(zone.querySelectorAll(".step[data-time]"))
+      .map(function (el) {
+        return { el: el, time: parseFloat(el.dataset.time) || 0 };
+      })
+      .sort(function (a, b) { return a.time - b.time; });
+
+    function update() {
+      var t = video.currentTime + 0.2;
+      var current = -1;
+      steps.forEach(function (step, i) { if (t >= step.time) current = i; });
+      steps.forEach(function (step, i) {
+        step.el.classList.toggle("is-current", i === current);
+      });
+    }
+
+    video.addEventListener("timeupdate", update);
+    video.addEventListener("seeked", update);
+
+    video.addEventListener("ended", function () {
+      steps.forEach(function (step) { step.el.classList.remove("is-current"); });
+    });
+  });
+
+  document.querySelectorAll(".player-frame").forEach(function (frame) {
+    var video = frame.querySelector("video.guide-video");
+    var btn = frame.querySelector(".pbtn");
+    var seek = frame.querySelector(".pseek");
+    var clockEl = frame.querySelector(".ptime");
+    if (!video || !btn || !seek || !clockEl) return;
+
+    var playLabel = btn.getAttribute("aria-label") || "Lancer la démonstration";
+    var pauseLabel = playLabel.replace(/^Lancer/, "Mettre en pause");
+
+    function clock(seconds) {
+      seconds = Math.max(0, Math.floor(seconds || 0));
+      var s = seconds % 60;
+      return Math.floor(seconds / 60) + ":" + (s < 10 ? "0" : "") + s;
+    }
+
+    function sync() {
+      var duration = video.duration || 0;
+      var ratio = duration ? video.currentTime / duration : 0;
+      clockEl.textContent = clock(video.currentTime) + " / " + clock(duration);
+      seek.value = String(Math.round(ratio * 1000));
+      seek.style.setProperty("--progress", ratio * 100 + "%");
+    }
+
+    function toggle() {
+      if (video.paused) {
+        var played = video.play();
+        if (played && played.catch) played.catch(function () {});
+      } else {
+        video.pause();
+      }
+    }
+
+    btn.addEventListener("click", toggle);
+    video.addEventListener("click", toggle);
+
+    video.addEventListener("play", function () {
+      btn.textContent = "❚❚";
+      btn.setAttribute("aria-label", pauseLabel);
+    });
+    video.addEventListener("pause", function () {
+      btn.textContent = "▶";
+      btn.setAttribute("aria-label", playLabel);
+    });
+
+    seek.addEventListener("input", function () {
+      if (video.duration) video.currentTime = (Number(seek.value) / 1000) * video.duration;
+      sync();
+    });
+
+    ["loadedmetadata", "timeupdate", "seeked"].forEach(function (name) {
+      video.addEventListener(name, sync);
+    });
+
+    sync();
+  });
+
+  document.querySelectorAll(".clip").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var video = videos[btn.dataset.video];
+      if (!video) return;
+      video.currentTime = parseFloat(btn.dataset.time) || 0;
+      var played = video.play();
+      if (played && played.catch) played.catch(function () {});
+      if (window.matchMedia("(max-width: 900px)").matches) {
+        video.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

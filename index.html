@@ -3,66 +3,254 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Memora — La répétition espacée pour ne jamais être débordé</title>
-<meta name="description" content="Memora : application Android de répétition espacée. Cours PDF annotables, flashcards intelligentes, plannings d'examens automatiques. 100 % hors-ligne et privée.">
+<title>Memora — Ton année sous contrôle, un planning à la fois</title>
+<meta name="description" content="Memora : application Android de répétition espacée. Tes cours, tes flashcards et ton planning d'examen, dans une app simple, privée et 100 % hors-ligne.">
+<meta name="theme-color" content="#6D5EF3">
+<link rel="icon" href="logo.jpg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
 <header class="nav">
-  <a class="logo" href="index.html"><img src="logo.png" alt="" class="logo-img">Memora</a>
-  <nav>
-    <a href="#fonctionnalites">Fonctionnalités</a>
-    <a href="#installer">Installation</a>
-    <a href="confidentialite.html">Confidentialité</a>
-    <a href="conditions.html">Conditions</a>
-  </nav>
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><img src="logo.jpg" alt="Logo Memora" class="logo-img">Memora</a>
+    <nav class="nav-links">
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="guide.html">Guide</a>
+      <a href="#video">Vidéo</a>
+      <a href="#installer">Installer</a>
+      <a class="nav-cta" href="https://github.com/SaranSouleymane/memora/releases/latest/download/Memora.apk">Télécharger</a>
+    </nav>
+  </div>
 </header>
 
-<section class="hero">
-  <div class="hero-top">
-    <img src="logo.png" alt="Logo Memora" class="hero-logo">
-    <span class="badge">v0.1.5 · Android · 100 % hors-ligne</span>
+<main>
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><span data-release-version>v0.1.5</span> · Android · 100 % hors-ligne</span>
+        <h1>Ton année sous contrôle,<br><span class="grad">un planning à la fois.</span></h1>
+        <p class="tagline">Memora planifie tes révisions au bon moment. Tes cours, tes
+          flashcards et ton planning d'examen, réunis dans une app simple qui reste
+          sur ton téléphone.</p>
+        <div class="cta">
+          <a class="btn btn-primary"
+             href="https://github.com/SaranSouleymane/memora/releases/latest/download/Memora.apk">
+             ⬇ Télécharger l'APK</a>
+          <a class="btn btn-ghost btn-small btn-alt"
+             href="https://github.com/SaranSouleymane/memora/releases/latest/download/Memora-armabi.apk"
+             title="Pour les appareils 32 bits (armeabi-v7a)">Version 32 bits</a>
+          <a class="btn btn-ghost" href="guide.html">Voir le guide</a>
+        </div>
+        <p class="micro">Gratuit · sans publicité · sans compte</p>
+        <p class="release-meta">Dernière version <strong data-release-version>v0.1.5</strong>
+          · mise en ligne le <time data-release-date datetime="2026-11-01">1er novembre 2026</time></p>
+      </div>
+      <div class="hero-art">
+        <div>
+          <div class="phone"><img src="img/cours-liste.jpg" alt="L'écran Mes cours de Memora"></div>
+          <div class="hero-note">🔒 Aucune donnée ne quitte ton téléphone</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fonctionnalites" class="section wrap">
+    <div class="section-head">
+      <span class="eyebrow">Fonctionnalités</span>
+      <h2>Tout ce qu'il faut pour réviser</h2>
+      <p>Pas de gadgets. Juste les outils dont tu as besoin, au même endroit.</p>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <div class="ico">📚</div>
+        <h3>Tes cours</h3>
+        <p>PDF, PowerPoint, Word ou images. Tout est rangé au même endroit.</p>
+      </div>
+      <div class="feature">
+        <div class="ico">🖍️</div>
+        <h3>Lis et annote</h3>
+        <p>Surligne, souligne et marque tes pages pendant que tu lis.</p>
+      </div>
+      <div class="feature">
+        <div class="ico">🃏</div>
+        <h3>Flashcards</h3>
+        <p>Crée une carte depuis un passage. Révise-la au bon moment.</p>
+      </div>
+      <div class="feature">
+        <div class="ico">🗓️</div>
+        <h3>Planning d'examen</h3>
+        <p>Choisis tes cours et ta date. Memora répartit les sessions.</p>
+      </div>
+      <div class="feature">
+        <div class="ico">📈</div>
+        <h3>Progression</h3>
+        <p>Ton temps d'étude, tes cartes maîtrisées et ta série de jours.</p>
+      </div>
+      <div class="feature">
+        <div class="ico">🔐</div>
+        <h3>Privé par design</h3>
+        <p>Aucun compte, aucun cloud. Tout reste sur ton appareil.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head">
+      <span class="eyebrow">En pratique</span>
+      <h2>Trois gestes, et c'est parti</h2>
+      <p>Ajoute tes cours, révise les cartes du jour, prépare ton examen.</p>
+    </div>
+    <div class="how">
+      <div class="how-card">
+        <img src="img/cours-liste.jpg" alt="Ajouter un cours dans Memora">
+        <div class="how-body">
+          <span>1</span>
+          <h3>Ajoute tes cours</h3>
+          <p>Importe un PDF, un PowerPoint ou des photos de tes notes.</p>
+        </div>
+      </div>
+      <div class="how-card">
+        <img src="img/flash-notation.jpg" alt="Noter une flashcard dans Memora">
+        <div class="how-body">
+          <span>2</span>
+          <h3>Révise sans y penser</h3>
+          <p>Memora te rappelle les cartes du jour. Tu notes : Encore,
+            Difficile, Bien ou Facile.</p>
+        </div>
+      </div>
+      <div class="how-card">
+        <img src="img/plan-liste.jpg" alt="Planning de révision dans Memora">
+        <div class="how-body">
+          <span>3</span>
+          <h3>Prépare ton examen</h3>
+          <p>Donne ta date et tes cours. Le planning se construit tout seul.</p>
+        </div>
+      </div>
+    </div>
+    <div class="how-more">
+      <a class="btn btn-ghost btn-small" href="guide.html">Voir le guide détaillé →</a>
+    </div>
+  </section>
+
+  <section id="video" class="section wrap">
+    <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+      <span class="eyebrow">Démo</span>
+      <h2>L'app en une minute</h2>
+      <p>Ajouter un cours, réviser une carte, préparer un planning :
+        tout tient dans cette courte vidéo.</p>
+    </div>
+    <!-- Pour remplacer par YouTube :
+         <iframe src="https://www.youtube.com/embed/ID_DE_LA_VIDEO"
+                 title="Présentation de Memora" allowfullscreen></iframe> -->
+    <div class="video-box">
+      <video controls playsinline preload="metadata" poster="video/poster.jpg">
+        <source src="video/memora.mp4" type="video/mp4">
+        Ton navigateur ne peut pas lire cette vidéo.
+        <a href="video/memora.mp4">Télécharge-la</a>.
+      </video>
+    </div>
+  </section>
+
+  <section id="installer" class="section wrap">
+    <div class="section-head">
+      <span class="eyebrow">Installation</span>
+      <h2>Installer Memora en 3 gestes</h2>
+      <p>L'APK s'installe directement, sans passer par le Play Store.</p>
+    </div>
+    <div class="install">
+      <div class="install-step">
+        <div class="num">1</div>
+        <h3>Télécharge l'APK</h3>
+        <p>Touche le bouton violet en haut de la page.</p>
+      </div>
+      <div class="install-step">
+        <div class="num">2</div>
+        <h3>Autorise l'installation</h3>
+        <p>Quand Android le demande : Paramètres → Applications spéciales →
+          Installer des applis inconnues.</p>
+      </div>
+      <div class="install-step">
+        <div class="num">3</div>
+        <h3>Ouvre et installe</h3>
+        <p>Touche le fichier téléchargé, puis « Installer ». C'est tout.</p>
+      </div>
+    </div>
+    <p class="note">Memora n'est pas encore sur le Play Store. Télécharge toujours
+      l'APK depuis ce site officiel pour être sûr d'avoir la bonne version.
+      La version principale convient à la quasi-totalité des appareils récents ;
+      si l'installation échoue, essaie la version 32 bits (armeabi-v7a).</p>
+    <div class="cta" style="margin-top:22px">
+      <a class="btn btn-primary"
+         href="https://github.com/SaranSouleymane/memora/releases/latest/download/Memora.apk">
+         ⬇ Télécharger Memora</a>
+      <a class="btn btn-ghost btn-small btn-alt"
+         href="https://github.com/SaranSouleymane/memora/releases/latest/download/Memora-armabi.apk"
+         title="Pour les appareils 32 bits (armeabi-v7a)">Version 32 bits</a>
+      <a class="btn btn-ghost" href="https://github.com/SaranSouleymane/memora">Versions &amp; code</a>
+    </div>
+  </section>
+
+  <section class="legal-links">
+    <a href="guide.html">📖 Guide complet</a>
+    <a href="confidentialite.html">🔐 Confidentialité</a>
+    <a href="conditions.html">⚖️ Conditions</a>
+    <a href="mailto:feedback.memora@proton.me">💬 Envoyer un commentaire</a>
+  </section>
+</main>
+
+<footer>
+  © 2026 l'Équipe · Memora <span data-release-version>v0.1.5</span> · Site hébergé par GitHub Pages
+  <div class="footer-release">Mise en ligne le
+    <time data-release-date datetime="2026-11-01">1er novembre 2026</time></div>
+  <div class="pied-liens">
+    <a href="index.html">Accueil</a>
+    <a href="guide.html">Guide</a>
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="conditions.html">Conditions</a>
   </div>
-  <h1>Mémorise mieux,<br><span class="grad">révise moins.</span></h1>
-  <p class="tagline">Memora planifie tes révisions au bon moment grâce à la répétition
-     espacée : cours PDF annotables, flashcards intelligentes et plannings d'examens
-     automatiques - sans compte, sans cloud, sans aucune donnée qui quitte ton téléphone.</p>
-  <div class="cta">
-    <a class="btn btn-primary"
-       href="https://github.com/SaranSouleymane/memora/releases/latest/download/Memora.apk">⬇ Télécharger l'APK</a>
-    <a class="btn btn-ghost" href="https://github.com/SaranSouleymane/memora">Versions & code</a>
-  </div>
-  <p class="micro">Gratuit · sans publicité · sans tracker</p>
-</section>
+</footer>
 
-<section id="fonctionnalites" class="grid">
-  <div class="card"><h3>📚 Mes cours</h3><p>Importe PDF et images, range-les en dossiers, suis ta progression de lecture en temps réel.</p></div>
-  <div class="card"><h3>🖍️ Lecteur qui annote</h3><p>Surligne, souligne, recherche, marque-pages — et transforme n'importe quelle sélection en flashcard.</p></div>
-  <div class="card"><h3>🃏 Flashcards espacées</h3><p>Encore / Difficile / Bien / Facile : les intervalles s'adaptent tout seuls à ta mémoire (algorithme type SM-2).</p></div>
-  <div class="card"><h3>🗓️ Mode examen</h3><p>Entre tes cours et ta date d'examen : Memora génère le planning de révision session par session, et te rappelle à l'heure.</p></div>
-  <div class="card"><h3>📈 Progression</h3><p>Jauges, graphique d'activité semaine/mois/année et stats globales pour voir ton effort réel.</p></div>
-  <div class="card"><h3>🔐 Privé par design</h3><p>Aucun compte, aucun serveur : tout vit dans une base locale sur ton appareil. Notifications 100 % locales.</p></div>
-</section>
+<script>
+/* Version + date de mise en ligne : valeurs statiques ci-dessus en secours,
+   puis relues depuis la dernière release GitHub quand elle est accessible. */
+(function () {
+  var cle = "memora-release";
+  var format = new Intl.DateTimeFormat("fr-FR",
+    {day: "numeric", month: "long", year: "numeric"});
+  function appliquer(version, date) {
+    document.querySelectorAll("[data-release-version]").forEach(function (el) {
+      if (version) el.textContent = version;
+    });
+    if (!date || isNaN(date)) return;
+    document.querySelectorAll("[data-release-date]").forEach(function (el) {
+      el.dateTime = date.toISOString().slice(0, 10);
+      el.textContent = format.format(date).replace(/^1 /, "1er ");
+    });
+  }
+  try {
+    var cache = JSON.parse(sessionStorage.getItem(cle) || "null");
+    if (cache && Date.now() - cache.t < 21600000) {
+      appliquer(cache.v, new Date(cache.d));
+    }
+  } catch (e) {}
+  /* Liste plutôt que /latest : répond 200 même sans release (et inclut les
+     pré-versions), donc aucune erreur console si rien n'est publié. */
+  fetch("https://api.github.com/repos/SaranSouleymane/memora/releases?per_page=1",
+        {headers: {Accept: "application/vnd.github+json"}})
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.length || !d[0].published_at) return;
+      var date = new Date(d[0].published_at);
+      appliquer(d[0].tag_name, date);
+      try {
+        sessionStorage.setItem(cle, JSON.stringify(
+          {v: d[0].tag_name, d: date.toISOString(), t: Date.now()}));
+      } catch (e) {}
+    })
+    .catch(function () {});
+})();
+</script>
 
-<section id="installer" class="install">
-  <h2>Installer Memora en 3 gestes</h2>
-  <ol>
-    <li><b>Télécharge</b> l'APK avec le bouton violet ci-dessus.</li>
-    <li>Autorise «&nbsp;Sources inconnues&nbsp;» quand Android te le demande
-        (Paramètres → Applications spéciales → Installer des applis inconnues).</li>
-    <li>Ouvre le fichier téléchargé et touche <b>Installer</b>. C'est tout ✅</li>
-  </ol>
-  <p class="micro">Memora n'est pas (encore) sur le Play Store : la diffusion se fait
-     directement depuis ce site officiel. Télécharge toujours l'APK ici pour garantir
-     son authenticité.</p>
-</section>
-
-<section class="legal-links">
-  <a href="confidentialite.html">🔐 Politique de confidentialité</a>
-  <a href="conditions.html">⚖️ Conditions d'utilisation</a>
-  <a href="mailto:feedback.memora@proton.me">💬 Envoyer un commentaire</a>
-</section>
-
-<footer>© 2026 l'Equipe · Memora v0.1.5 · Site hébergé par GitHub Pages</footer>
 </body>
 </html>
