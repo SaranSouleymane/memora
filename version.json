@@ -1,6 +1,11 @@
 {
-  "version": "0.2.7",
+  "version": "0.2.8",
   "url": "https://saransouleymane.github.io/memora/#installer",
-  "notes": "Memora vérifie désormais les mises à jour au lancement, une fois par jour. Lecteurs PDF, Word et PowerPoint fiabilisés, partage des cours amélioré.",
-  "date": "2026-11-29"
+  "notes": "Memora peut maintenant télécharger et installer ses mises à jour directement, sans passer par le site.",
+  "date": "2026-12-01",
+  "apks": {
+    "arm64-v8a": "https://github.com/SaranSouleymane/memora/releases/download/v0.2.8/Memora.apk",
+    "armeabi-v7a": "https://github.com/SaranSouleymane/memora/releases/download/v0.2.8/Memora-armabi.apk",
+    "x86_64": "https://github.com/SaranSouleymane/memora/releases/download/v0.2.8/Memora-x86_64.apk"
+  }
 }
