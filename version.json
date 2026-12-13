@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
+  "version": "0.3.8",
   "url": "https://saransouleymane.github.io/memora/#installer",
-  "notes": "Memora peut maintenant télécharger et installer ses mises à jour directement, sans passer par le site.",
-  "date": "2026-12-01",
+  "notes": "Memora passe sur Flutter : plus fluide sur téléphone. La mise à jour remplace l'ancienne version et conserve tes cours, tes flashcards, tes plannings et ta progression.",
+  "date": "2026-12-13",
   "apks": {
-    "arm64-v8a": "https://github.com/SaranSouleymane/memora/releases/download/v0.2.8/Memora.apk",
-    "armeabi-v7a": "https://github.com/SaranSouleymane/memora/releases/download/v0.2.8/Memora-armabi.apk",
-    "x86_64": "https://github.com/SaranSouleymane/memora/releases/download/v0.2.8/Memora-x86_64.apk"
+    "arm64-v8a": "https://github.com/SaranSouleymane/memora/releases/download/v0.3.8/Memora.apk",
+    "armeabi-v7a": "https://github.com/SaranSouleymane/memora/releases/download/v0.3.8/Memora.apk",
+    "x86_64": "https://github.com/SaranSouleymane/memora/releases/download/v0.3.8/Memora.apk"
   }
 }
